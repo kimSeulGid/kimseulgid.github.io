@@ -184,7 +184,7 @@ h2 em{font-style:normal;background:linear-gradient(90deg,var(--ember2),var(--emb
 
 #contact{text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 130%,rgba(255,110,40,.22),transparent 70%),var(--bg2)}
 #contact .lead{margin:0 auto}
-.contact{margin:40px auto 0;max-width:720px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact{margin:40px auto 0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .cbox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;text-align:left;transition:border-color .3s}
 .cbox:hover{border-color:rgba(255,179,71,.4)}
 .cbox small{color:var(--ember2);font-weight:800;font-size:12.5px;letter-spacing:.08em}
@@ -402,6 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
       <h2>함께 <em>이야기해요</em></h2>
       <p class="lead">게임 이용 문의, 버그 제보, 제휴·협업 제안 모두 환영합니다.</p></div>
       <div class="contact">
+        <a class="cbox reveal" id="mailCard" style="display:none"><small>EMAIL</small><b id="mailText"></b><span>게임 문의 · 버그 제보 · 제휴·협업 제안</span></a>
         <div class="cbox reveal"><small>IN GAME</small><b>설정 → 문의·버그 신고</b><span>게임 안에서 바로 보내면 가장 빠르게 확인합니다.</span></div>
         <a class="cbox reveal d1" href="https://kimseulgid.github.io/legionkingdom-privacy/" target="_blank" rel="noopener"><small>POLICY</small><b>개인정보처리방침 ›</b><span>레기온 킹덤 디펜스 개인정보 처리 안내</span></a>
       </div>
@@ -413,6 +414,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
   <div class="wrap">
     <div>
       <div class="fbrand"><svg viewBox="0 0 64 64"><use href="#forge"/></svg>DARKFORGE GAMES</div>
+      <div id="mailFoot" style="display:none">문의 <a id="mailFootLink"></a></div>
       <div>© 2026 DARKFORGE GAMES. All rights reserved.</div>
     </div>
     <div class="flinks">
@@ -426,6 +428,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
 <a class="to-top" id="toTop" href="#top" aria-label="맨 위로">↑</a>
 
 <script>
+// ▼ 문의 이메일: 아래 따옴표 안에 주소를 넣으면 문의 칸과 맨 아래에 나타남 (비워 두면 숨김)
+var MAIL = "";
+(function(){
+  if(MAIL){var c=document.getElementById('mailCard');c.href='mailto:'+MAIL;c.style.display='';document.getElementById('mailText').textContent=MAIL;
+    var f=document.getElementById('mailFoot');f.style.display='';var l=document.getElementById('mailFootLink');l.href='mailto:'+MAIL;l.textContent=MAIL}
+})();
 (function(){
   var hdr=document.getElementById('hdr'),top=document.getElementById('toTop');
   function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>40);top.classList.toggle('show',y>700)}
