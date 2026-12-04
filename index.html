@@ -5,205 +5,405 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DARKFORGE GAMES | 레기온 킹덤 디펜스</title>
 <meta name="description" content="DARKFORGE GAMES(다크포지 게임즈) 공식 홈페이지. 모바일 랜덤 디펜스 게임 레기온 킹덤 디펜스(Legion Kingdom) 개발사.">
-<meta name="keywords" content="DARKFORGE GAMES, 다크포지 게임즈, 레기온 킹덤, 레기온 킹덤 디펜스, 레기온킹덤, Legion Kingdom, 랜덤 디펜스, 모바일 게임">
+<meta name="keywords" content="DARKFORGE GAMES, 다크포지 게임즈, 다크포지, 레기온 킹덤, 레기온 킹덤 디펜스, 레기온킹덤, Legion Kingdom, 랜덤 디펜스, 모바일 게임">
 <link rel="canonical" href="https://darkforge-games.com/">
-<!-- 네이버 서치어드바이저 사이트 소유 확인: 받은 코드로 아래 content 를 바꿈 -->
 <meta name="naver-site-verification" content="7992890b2f788b2eab4bee7261e1094c072bea64" />
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://darkforge-games.com/">
 <meta property="og:title" content="DARKFORGE GAMES">
-<meta property="og:description" content="작은 대장간에서, 오래 즐길 세계를 벼립니다. 레기온 킹덤: 랜덤 디펜스">
+<meta property="og:description" content="작은 대장간에서, 오래 즐길 세계를 벼립니다. 레기온 킹덤 디펜스">
 <meta property="og:image" content="https://darkforge-games.com/img/lk_feature.jpg">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23ff8a3a' d='M32 4c4 8 12 12 10 22-1 6-5 9-10 10 4-5 3-10-1-14 0 6-6 8-8 14-1 3 0 6 2 8-7-2-11-8-10-15 1-9 13-14 17-25z'/%3E%3Cpath fill='%23c9d3e0' d='M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0a0c; --bg2:#141116; --card:#1a161c; --line:rgba(255,255,255,.08);
-  --text:#efe9e4; --dim:#a79f98; --ember:#ff7a2f; --ember2:#ffb347; --steel:#8fa6c4;
+  --bg:#09080a;--bg2:#111015;--card:#17141b;--card2:#1e1a22;--line:rgba(255,255,255,.08);
+  --text:#f1ebe5;--dim:#a8a09a;--ember:#ff7a2f;--ember2:#ffb347;--gold:#e9c46a;--steel:#9ab0cf;
+  --max:1200px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 
-/* 상단 메뉴 */
-header{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(11,10,12,.72);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-family:Cinzel,serif;font-weight:800;letter-spacing:.12em;font-size:18px}
-.brand svg{width:30px;height:30px}
-nav a{margin-left:22px;color:var(--dim);font-size:15px;font-weight:500;transition:color .2s}
-nav a:hover{color:var(--ember2)}
-@media (max-width:600px){nav a{margin-left:14px;font-size:14px}.brand span{display:none}}
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+header.solid{background:rgba(9,8,10,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:34px;height:34px;filter:drop-shadow(0 0 10px rgba(255,122,47,.5))}
+.brand b{font-family:Cinzel,serif;font-weight:900;letter-spacing:.16em;font-size:19px}
+.brand small{display:block;font-family:Cinzel,serif;font-size:9px;letter-spacing:.6em;color:var(--steel);margin-top:-4px}
+#nav{display:flex;align-items:center;gap:30px}
+#nav a.link{color:#cfc7c0;font-size:15px;font-weight:500;position:relative;padding:6px 0}
+#nav a.link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ember);transform:scaleX(0);transition:transform .25s}
+#nav a.link:hover{color:#fff}#nav a.link:hover::after{transform:scaleX(1)}
+.nav-cta{padding:10px 20px;border-radius:999px;background:linear-gradient(180deg,var(--ember2),var(--ember));color:#1b0d03;font-weight:800;font-size:14px}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.04);color:#fff;font-size:20px}
+@media (max-width:860px){
+  #nav{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:rgba(9,8,10,.97);border-bottom:1px solid var(--line);padding:8px 24px 20px;transform:translateY(-130%);transition:transform .3s}
+  #nav.open{transform:none}
+  #nav a.link{padding:14px 0;border-bottom:1px solid var(--line)}
+  .nav-cta{margin-top:14px;text-align:center}
+  .burger{display:block}
+}
 
-/* 첫 화면 */
-.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;
-  background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(255,110,40,.28),transparent 70%),
-             radial-gradient(ellipse 60% 50% at 50% 0%,rgba(90,110,160,.16),transparent 70%),var(--bg)}
-.hero .mark{width:120px;height:120px;margin:0 auto 26px;filter:drop-shadow(0 0 24px rgba(255,122,47,.55))}
-.hero h1{font-family:Cinzel,serif;font-weight:800;font-size:clamp(40px,8vw,86px);letter-spacing:.14em;line-height:1.05;
-  background:linear-gradient(180deg,#fff4e6 0%,#ffc27a 55%,#ff7a2f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero .sub{font-family:Cinzel,serif;letter-spacing:.5em;color:var(--steel);font-size:clamp(12px,2vw,16px);margin-top:6px}
-.hero p.tag{margin:28px auto 0;max-width:560px;color:var(--dim);font-size:clamp(16px,2.2vw,19px)}
-.btn{display:inline-flex;align-items:center;gap:10px;margin-top:36px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:16px;
-  background:linear-gradient(180deg,var(--ember2),var(--ember));color:#1b0d03;box-shadow:0 8px 30px rgba(255,122,47,.35);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(255,122,47,.5)}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25);box-shadow:none}
-.ember{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--ember2);box-shadow:0 0 10px 2px var(--ember);opacity:0;animation:rise linear infinite}
-@keyframes rise{0%{transform:translateY(0) scale(1);opacity:0}10%{opacity:.9}100%{transform:translateY(-95vh) scale(.3);opacity:0}}
-.hero h1{word-break:keep-all}
-@media (max-width:600px){.hero h1{font-size:11vw;letter-spacing:.06em}.hero .sub{letter-spacing:.35em}.hero p.tag{padding:0 16px}}
-.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--dim);font-size:13px;letter-spacing:.2em}
+.hero{position:relative;height:100vh;min-height:680px;overflow:hidden;display:flex;align-items:flex-end;padding:0}
+.strips{position:absolute;inset:0;display:flex;transform:skewX(-8deg) scale(1.18);transform-origin:center}
+.strip{flex:1;overflow:hidden;filter:saturate(1.05) brightness(.62);transition:flex .7s cubic-bezier(.2,.8,.2,1),filter .5s;border-right:2px solid rgba(0,0,0,.6)}
+.strip:hover{flex:1.9;filter:saturate(1.15) brightness(.92)}
+.strip>div{width:100%;height:100%;transform:skewX(8deg) scale(1.1)}
+.veil{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(9,8,10,.55) 0%,rgba(9,8,10,0) 28%,rgba(9,8,10,.1) 55%,rgba(9,8,10,.96) 92%),
+             radial-gradient(ellipse 70% 55% at 50% 110%,rgba(255,110,40,.35),transparent 70%)}
+.hero-copy{position:relative;z-index:2;width:100%;padding:0 20px 100px;text-align:center;pointer-events:none}
+.hero-copy a,.hero-copy .kicker{pointer-events:auto}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:7px 16px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid rgba(255,179,71,.35);color:var(--ember2);font-size:13px;font-weight:700;backdrop-filter:blur(6px)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 10px #ff4d4d;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.3}}
+.hero h1{margin-top:18px;font-family:Cinzel,serif;font-weight:900;font-size:clamp(40px,8.6vw,112px);line-height:1;letter-spacing:.1em;
+  background:linear-gradient(180deg,#fff6ea 10%,#ffcf8a 55%,#ff7a2f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 30px rgba(0,0,0,.6))}
+.hero .sub{font-family:Cinzel,serif;letter-spacing:.7em;color:var(--steel);font-size:clamp(12px,1.6vw,16px);margin-top:10px;padding-left:.7em}
+.hero p.tag{margin:22px auto 0;max-width:620px;color:#ddd4cc;font-size:clamp(15px,2vw,19px);text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.fire{background:linear-gradient(180deg,var(--ember2),var(--ember));color:#1b0d03;box-shadow:0 10px 34px rgba(255,122,47,.45)}
+.btn.fire:hover{transform:translateY(-2px);box-shadow:0 14px 44px rgba(255,122,47,.6)}
+.btn.glass{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px)}
+.btn.glass:hover{background:rgba(255,255,255,.16)}
+.ember{position:absolute;bottom:-10px;border-radius:50%;background:var(--ember2);box-shadow:0 0 12px 3px var(--ember);opacity:0;animation:rise linear infinite;z-index:1;pointer-events:none}
+@keyframes rise{0%{transform:translate(0,0) scale(1);opacity:0}10%{opacity:.9}100%{transform:translate(var(--dx),-100vh) scale(.2);opacity:0}}
+.scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;width:24px;height:40px;border:2px solid rgba(255,255,255,.35);border-radius:14px}
+.scroll::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media (max-width:700px){.strip:nth-child(n+5){display:none}.strips{transform:skewX(-6deg) scale(1.25)}.hero h1{letter-spacing:.05em}}
 
-/* 섹션 공통 */
-section{padding:110px 0}
-.eyebrow{font-family:Cinzel,serif;color:var(--ember);letter-spacing:.35em;font-size:13px;font-weight:600}
-h2{font-size:clamp(28px,4.4vw,42px);font-weight:900;margin:10px 0 18px;line-height:1.25}
-.lead{color:var(--dim);max-width:640px;font-size:17px}
+section{position:relative;padding:130px 0}
+.eyebrow{font-family:Cinzel,serif;color:var(--ember);letter-spacing:.38em;font-size:13px;font-weight:800}
+h2{font-size:clamp(30px,4.6vw,50px);font-weight:900;line-height:1.2;margin:12px 0 18px;word-break:keep-all}
+h2 em{font-style:normal;background:linear-gradient(90deg,var(--ember2),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--dim);font-size:17.5px;max-width:660px;word-break:keep-all}
+.center{text-align:center}.center .lead{margin:0 auto}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(255,179,71,.35),transparent)}
+@media (max-width:700px){section{padding:90px 0}}
 
-/* 게임 */
-#games{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
-.game{margin-top:46px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden}
-.game .art{position:relative;height:100%;min-height:340px;background:url(img/lk_feature.jpg) left center/cover}
-.game .art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--card))}
-.game .info{padding:40px 40px 40px 0}
-.badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(255,122,47,.14);color:var(--ember2);border:1px solid rgba(255,122,47,.35)}
-.game h3{font-size:30px;font-weight:900;margin:14px 0 6px}
-.game .genre{color:var(--steel);font-size:15px;margin-bottom:18px}
-.game ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
-.game li{display:flex;gap:10px;color:#d8d0c9;font-size:15.5px}
-.game li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;transform:rotate(45deg);background:var(--ember)}
-.store{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:14px;background:#000;border:1px solid rgba(255,255,255,.22);transition:border-color .2s}
-.store:hover{border-color:var(--ember2)}
-.store small{display:block;font-size:11px;color:var(--dim);line-height:1}
-.store b{font-size:17px;line-height:1.2}
-@media (max-width:860px){.game{grid-template-columns:1fr}.game .art{min-height:220px}.game .art::after{background:linear-gradient(180deg,transparent 55%,var(--card))}.game .info{padding:0 24px 32px}}
+#game{background:radial-gradient(ellipse 60% 50% at 80% 0%,rgba(90,110,170,.14),transparent 70%),var(--bg)}
+.showcase{margin-top:56px;position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--line);min-height:520px;display:grid;grid-template-columns:1.15fr 1fr;background:var(--card)}
+.showcase .visual{position:relative;background:url(img/bg_splash.jpg) center 30%/cover}
+.showcase .visual::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,20,27,0) 40%,var(--card) 100%),linear-gradient(0deg,rgba(23,20,27,.7),transparent 40%)}
+.showcase .emblem{position:absolute;left:36px;bottom:30px;width:190px;z-index:2;filter:drop-shadow(0 8px 24px rgba(0,0,0,.7))}
+.showcase .info{padding:52px 52px 52px 10px;display:flex;flex-direction:column;justify-content:center}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:800;background:rgba(255,122,47,.12);color:var(--ember2);border:1px solid rgba(255,122,47,.35)}
+.showcase h3{font-size:clamp(28px,3.4vw,40px);font-weight:900;margin:16px 0 4px;line-height:1.15;word-break:keep-all}
+.showcase .en{font-family:Cinzel,serif;color:var(--steel);letter-spacing:.2em;font-size:13px;margin-bottom:20px}
+.showcase p{color:#cfc7bf;font-size:16px;margin-bottom:26px;word-break:keep-all}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:30px}
+.stat{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:14px 8px;text-align:center}
+.stat b{display:block;font-family:Cinzel,serif;font-size:24px;color:var(--gold);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--dim)}
+.store-row{display:flex;gap:12px;flex-wrap:wrap}
+.store{display:inline-flex;align-items:center;gap:12px;padding:11px 20px;border-radius:14px;background:#000;border:1px solid rgba(255,255,255,.25);transition:border-color .2s,transform .2s}
+.store:hover{border-color:var(--ember2);transform:translateY(-2px)}
+.store small{display:block;font-size:10.5px;color:var(--dim);line-height:1}
+.store b{font-size:17px;line-height:1.25}
+.store.soon{opacity:.45;pointer-events:none}
+@media (max-width:900px){.showcase{grid-template-columns:1fr}.showcase .visual{min-height:300px}.showcase .visual::after{background:linear-gradient(180deg,transparent 40%,var(--card))}.showcase .info{padding:8px 24px 34px}.stats{grid-template-columns:repeat(2,1fr)}.showcase .emblem{width:150px;left:20px}}
 
-.shots{display:flex;gap:16px;overflow-x:auto;padding:34px 2px 10px;scroll-snap-type:x mandatory;scrollbar-width:thin}
-.shots img{flex:none;width:200px;border-radius:18px;border:1px solid var(--line);scroll-snap-align:start;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+#heroes{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.roster{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hcard{position:relative;border-radius:22px;padding:22px 18px 20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(0,0,0,.2)),var(--card);border:1px solid var(--line);transition:transform .35s,border-color .35s,box-shadow .35s}
+.hcard::before{content:"";position:absolute;inset:-40% -20% auto -20%;height:80%;background:radial-gradient(closest-side,var(--c),transparent);opacity:.35;transition:opacity .35s}
+.hcard:hover{transform:translateY(-8px);border-color:var(--c);box-shadow:0 20px 50px -18px var(--c)}
+.hcard:hover::before{opacity:.6}
+.hcard img{position:relative;height:190px;margin:0 auto 10px;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.6));transition:transform .4s}
+.hcard:hover img{transform:scale(1.07)}
+.tier{position:relative;display:inline-block;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--c);color:#140b02}
+.hcard h4{position:relative;font-size:20px;font-weight:900;margin:8px 0 0}
+.hcard p{position:relative;color:var(--dim);font-size:13.5px;word-break:keep-all}
+@media (max-width:900px){.roster{grid-template-columns:repeat(2,1fr);gap:12px}.hcard img{height:150px}}
 
-/* 스튜디오 */
-.values{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.value{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
-.value .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(255,122,47,.12);color:var(--ember2);font-size:22px;margin-bottom:16px}
-.value h4{font-size:19px;margin-bottom:8px}
-.value p{color:var(--dim);font-size:15px}
-@media (max-width:860px){.values{grid-template-columns:1fr}}
+.kings{margin-top:50px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;height:520px}
+.king{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#000 center 15%/cover;transition:flex .5s,transform .4s;display:flex;align-items:flex-end}
+.king::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.92))}
+.king .k{position:relative;z-index:1;padding:18px 16px}
+.king .k small{display:block;font-family:Cinzel,serif;font-size:10px;letter-spacing:.25em;color:var(--gold)}
+.king .k b{display:block;font-size:20px;font-weight:900}
+.king .k span{display:block;font-size:12.5px;color:#cfc7bf;max-height:0;overflow:hidden;transition:max-height .5s;word-break:keep-all}
+.king:hover{transform:translateY(-6px)}
+.king:hover .k span{max-height:80px}
+@media (min-width:901px){.kings{display:flex}.king{flex:1}.king:hover{flex:2.2}}
+@media (max-width:900px){.kings{grid-template-columns:repeat(3,1fr);height:auto}.king{height:300px}.king .k span{max-height:80px}}
+@media (max-width:560px){.kings{grid-template-columns:repeat(2,1fr)}.king{height:250px}}
 
-/* 문의 */
-#contact{text-align:center;background:radial-gradient(ellipse 70% 80% at 50% 120%,rgba(255,110,40,.18),transparent 70%),var(--bg)}
+#modes{background:var(--bg2)}
+.modes{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.mode{position:relative;border-radius:22px;overflow:hidden;min-height:360px;border:1px solid var(--line);display:flex;align-items:flex-end;background:#000 center/cover;transition:transform .35s}
+.mode::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.9))}
+.mode:hover{transform:translateY(-6px)}
+.mode .m{position:relative;z-index:1;padding:22px}
+.mode .m em{font-style:normal;font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--ember2)}
+.mode .m b{display:block;font-size:22px;font-weight:900;margin:4px 0}
+.mode .m span{font-size:14px;color:#cfc7bf}
+@media (max-width:900px){.modes{grid-template-columns:repeat(2,1fr)}.mode{min-height:260px}}
+@media (max-width:560px){.modes{grid-template-columns:1fr}}
+
+.gallery{margin-top:56px;display:flex;gap:22px;overflow-x:auto;padding:10px 4px 26px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#3a3138 transparent}
+.phone{flex:none;width:230px;border-radius:30px;padding:8px;background:linear-gradient(160deg,#2a2530,#121015);border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 50px -20px rgba(0,0,0,.9);scroll-snap-align:center;transition:transform .35s}
+.phone:hover{transform:translateY(-8px) rotate(-1deg)}
+.phone img{border-radius:23px}
+@media (max-width:560px){.phone{width:190px}}
+
+.news{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .3s,border-color .3s}
+.post:hover{transform:translateY(-6px);border-color:rgba(255,179,71,.4)}
+.post .img{height:170px;background:#000 center/cover}
+.post .body{padding:22px 22px 24px}
+.post time{font-size:12.5px;color:var(--ember2);font-weight:700}
+.post h4{font-size:18.5px;font-weight:900;margin:8px 0;line-height:1.35;word-break:keep-all}
+.post p{color:var(--dim);font-size:14.5px;word-break:keep-all}
+@media (max-width:900px){.news{grid-template-columns:1fr}}
+
+#studio{background:radial-gradient(ellipse 60% 60% at 10% 30%,rgba(255,122,47,.12),transparent 70%),var(--bg)}
+.studio{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.forge-art{position:relative;aspect-ratio:1;border-radius:28px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 60%,rgba(255,122,47,.45),transparent 55%),#0d0b0f;display:grid;place-items:center}
+.forge-art svg{width:56%;filter:drop-shadow(0 0 40px rgba(255,122,47,.6));animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.values{display:grid;gap:14px;margin-top:30px}
+.value{display:flex;gap:18px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.value .ic{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(255,122,47,.12);color:var(--ember2);font-size:22px}
+.value h4{font-size:17.5px;margin-bottom:2px}
+.value p{color:var(--dim);font-size:14.5px;word-break:keep-all}
+@media (max-width:900px){.studio{grid-template-columns:1fr;gap:36px}.forge-art{max-width:380px;margin:0 auto;width:100%}}
+
+#contact{text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 130%,rgba(255,110,40,.22),transparent 70%),var(--bg2)}
 #contact .lead{margin:0 auto}
-.contact-box{margin:34px auto 0;max-width:560px;display:grid;gap:14px}
-.contact-row{display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;text-align:left}
-.contact-row span{color:var(--dim);font-size:14px}
-.contact-row b{font-size:15.5px}
+.contact{margin:40px auto 0;max-width:720px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cbox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;text-align:left;transition:border-color .3s}
+.cbox:hover{border-color:rgba(255,179,71,.4)}
+.cbox small{color:var(--ember2);font-weight:800;font-size:12.5px;letter-spacing:.08em}
+.cbox b{display:block;font-size:18px;margin:6px 0 4px}
+.cbox span{color:var(--dim);font-size:14px}
+@media (max-width:700px){.contact{grid-template-columns:1fr}}
 
-footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a:hover{color:var(--ember2)}
+footer{border-top:1px solid var(--line);padding:46px 0 40px;color:var(--dim);font-size:13.5px;background:var(--bg)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.fbrand{display:flex;align-items:center;gap:10px;color:var(--text);font-family:Cinzel,serif;font-weight:900;letter-spacing:.14em;margin-bottom:10px}
+.fbrand svg{width:26px;height:26px}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.flinks a:hover{color:var(--ember2)}
+.to-top{position:fixed;right:20px;bottom:20px;z-index:40;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,122,47,.92);color:#1b0d03;font-weight:900;box-shadow:0 10px 30px rgba(255,122,47,.4);opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s;pointer-events:none}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="brand" href="#top">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#forge"/></svg>
-      <span>DARKFORGE</span>
-    </a>
-    <nav>
-      <a href="#games">게임</a>
-      <a href="#studio">스튜디오</a>
-      <a href="#contact">문의</a>
-    </nav>
-  </div>
-</header>
-
-<!-- 로고: 모루 + 불꽃 -->
-<svg width="0" height="0" style="position:absolute">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#ffa53a"/><stop offset="1" stop-color="#ffe7a8"/>
-    </linearGradient>
+    <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#ffa53a"/><stop offset="1" stop-color="#ffe7a8"/></linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7edf5"/><stop offset="1" stop-color="#8fa6c4"/></linearGradient>
     <symbol id="forge" viewBox="0 0 64 64">
       <path fill="url(#fl)" d="M32 4c4 8 12 12 10 22-1 6-5 9-10 10 4-5 3-10-1-14 0 6-6 8-8 14-1 3 0 6 2 8-7-2-11-8-10-15 1-9 13-14 17-25z"/>
-      <path fill="#c9d3e0" d="M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z"/>
-      <path fill="#8fa6c4" d="M22 54h20v4H22z"/>
+      <path fill="url(#st)" d="M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z"/>
     </symbol>
   </defs>
 </svg>
 
+<header id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="DARKFORGE GAMES 홈">
+      <svg viewBox="0 0 64 64"><use href="#forge"/></svg>
+      <div><b>DARKFORGE</b><small>GAMES</small></div>
+    </a>
+    <button class="burger" id="burger" aria-label="메뉴">☰</button>
+    <nav id="nav">
+      <a class="link" href="#game">게임</a>
+      <a class="link" href="#heroes">영웅</a>
+      <a class="link" href="#kings">왕</a>
+      <a class="link" href="#news">소식</a>
+      <a class="link" href="#studio">스튜디오</a>
+      <a class="link" href="#contact">문의</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener">지금 플레이</a>
+    </nav>
+  </div>
+</header>
+
 <main id="top">
   <section class="hero">
-    <div>
-      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#forge"/></svg>
+    <div class="strips" aria-hidden="true">
+      <div class="strip"><div style="background:url(img/king_edric.jpg) center 15%/cover"></div></div>
+      <div class="strip"><div style="background:url(img/king_igretta.jpg) center 15%/cover"></div></div>
+      <div class="strip"><div style="background:url(img/king_volteon.jpg) center 15%/cover"></div></div>
+      <div class="strip"><div style="background:url(img/king_nocturs.jpg) center 15%/cover"></div></div>
+      <div class="strip"><div style="background:url(img/king_midar.jpg) center 15%/cover"></div></div>
+      <div class="strip"><div style="background:url(img/king_gordin.jpg) center 15%/cover"></div></div>
+    </div>
+    <div class="veil"></div>
+    <div class="hero-copy">
+      <span class="kicker"><i></i>레기온 킹덤 디펜스 · Google Play 테스트 진행 중</span>
       <h1>DARKFORGE</h1>
       <div class="sub">G A M E S</div>
-      <p class="tag">작은 대장간에서, 오래 즐길 세계를 벼립니다.<br>정직한 재미와 꾸준한 업데이트로 만드는 모바일 게임 스튜디오.</p>
-      <a class="btn" href="#games">첫 작품 보러 가기 →</a>
+      <p class="tag">작은 대장간에서, 오래 즐길 세계를 벼립니다.</p>
+      <div class="cta-row">
+        <a class="btn fire" href="#game">레기온 킹덤 보기</a>
+        <a class="btn glass" href="#studio">스튜디오 소개</a>
+      </div>
     </div>
-    <div class="scroll-hint">SCROLL</div>
+    <div class="scroll" aria-hidden="true"></div>
   </section>
 
-  <section id="games">
+  <section id="game">
     <div class="wrap">
-      <div class="eyebrow">OUR GAMES</div>
-      <h2>레기온 킹덤: 랜덤 디펜스</h2>
-      <p class="lead">몰려오는 적에게서 왕을 지켜라. 뽑을 때마다 달라지는 영웅, 합성과 진화로 완성하는 나만의 군단.</p>
-
-      <div class="game">
-        <div class="art" role="img" aria-label="레기온 킹덤 대표 이미지"></div>
+      <div class="reveal"><div class="eyebrow">FEATURED GAME</div>
+      <h2>왕을 지켜라,<br><em>레기온 킹덤 디펜스</em></h2>
+      <p class="lead">뽑을 때마다 달라지는 랜덤 영웅, 합성과 진화로 완성하는 나만의 군단. 몰려오는 적을 막고 왕국을 지키는 전략 디펜스 RPG.</p></div>
+      <div class="showcase reveal d1">
+        <div class="visual"><img class="emblem" src="img/lk_emblem.png" alt="레기온 킹덤 로고"></div>
         <div class="info">
-          <span class="badge">Google Play 비공개 테스트 중 · 곧 출시</span>
-          <h3>Legion Kingdom</h3>
-          <div class="genre">레기온 킹덤 디펜스 · 랜덤 디펜스 · 수집형 RPG · Android</div>
-          <ul>
-            <li>노멀부터 신화까지 영웅 56종 · 합성과 3단계 진화, 신화는 갈림길 진화</li>
-            <li>실시간 1:1 대결과 친구와 함께하는 2인 협동 방어</li>
-            <li>무한의 탑 · 요일 던전 · 유물 · 왕 수집으로 이어지는 성장</li>
-            <li>무과금으로도 신화까지 — 공정하게 설계한 성장 곡선</li>
-          </ul>
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener">
-            <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path fill="#34d399" d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z"/><path fill="#60a5fa" d="M18.5 9.5L14 14 1 1c.3-.2.8-.2 1.3 0l16.2 8.5z"/><path fill="#f87171" d="M18.5 18.5L2.3 27c-.5.2-1 .2-1.3 0l13-13 4.5 4.5z"/><path fill="#fbbf24" d="M24.6 12.4c1 .6 1 2.6 0 3.2l-6.1 2.9L14 14l4.5-4.5 6.1 2.9z"/></svg>
-            <div><small>GET IT ON</small><b>Google Play</b></div>
-          </a>
+          <span class="pill">● 비공개 테스트 중 · 정식 출시 준비</span>
+          <h3>레기온 킹덤: 랜덤 디펜스</h3>
+          <div class="en">LEGION KINGDOM</div>
+          <p>노멀부터 신화까지, 같은 영웅을 겹쳐 합성하고 3단계로 진화시키세요. 신화 영웅은 마지막 진화에서 두 갈래 중 하나를 고릅니다. 실시간 1:1 대결과 친구와의 2인 협동도 함께.</p>
+          <div class="stats">
+            <div class="stat"><b>56</b><span>영웅</span></div>
+            <div class="stat"><b>6</b><span>왕</span></div>
+            <div class="stat"><b>1:1</b><span>실시간 대결</span></div>
+            <div class="stat"><b>2인</b><span>협동 방어</span></div>
+          </div>
+          <div class="store-row">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener">
+              <svg width="24" height="26" viewBox="0 0 26 28" aria-hidden="true"><path fill="#34d399" d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z"/><path fill="#60a5fa" d="M18.5 9.5L14 14 1 1c.3-.2.8-.2 1.3 0l16.2 8.5z"/><path fill="#f87171" d="M18.5 18.5L2.3 27c-.5.2-1 .2-1.3 0l13-13 4.5 4.5z"/><path fill="#fbbf24" d="M24.6 12.4c1 .6 1 2.6 0 3.2l-6.1 2.9L14 14l4.5-4.5 6.1 2.9z"/></svg>
+              <div><small>GET IT ON</small><b>Google Play</b></div>
+            </a>
+            <span class="store soon">
+              <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path fill="#fff" d="M18.2 13.8c0-3 2.5-4.5 2.6-4.6-1.4-2.1-3.6-2.4-4.4-2.4-1.9-.2-3.6 1.1-4.6 1.1-.9 0-2.4-1.1-3.9-1-2 0-3.9 1.2-4.9 3-2.1 3.7-.5 9.1 1.5 12 1 1.4 2.2 3 3.7 3 1.5-.1 2-1 3.8-1s2.3 1 3.9.9c1.6 0 2.6-1.4 3.6-2.9 1.1-1.6 1.6-3.2 1.6-3.3 0 0-3-1.2-3-4.8zM15.3 4.9c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.6.8-3.5 1.8-.8.9-1.4 2.3-1.2 3.7 1.3.1 2.7-.7 3.5-1.7z"/></svg>
+              <div><small>COMING SOON</small><b>App Store</b></div>
+            </span>
+          </div>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="shots" aria-label="게임 화면">
-        <img src="img/lk_shot1.jpg" alt="게임 화면 1" loading="lazy">
-        <img src="img/lk_shot2.jpg" alt="게임 화면 2" loading="lazy">
-        <img src="img/lk_shot3.jpg" alt="게임 화면 3" loading="lazy">
-        <img src="img/lk_shot4.jpg" alt="게임 화면 4" loading="lazy">
-        <img src="img/lk_shot5.jpg" alt="게임 화면 5" loading="lazy">
-        <img src="img/lk_shot6.jpg" alt="게임 화면 6" loading="lazy">
+  <div class="divider"></div>
+
+  <section id="heroes">
+    <div class="wrap center">
+      <div class="reveal"><div class="eyebrow">HEROES</div>
+      <h2>전장을 바꾸는 <em>신화 영웅</em></h2>
+      <p class="lead">각자의 고유 스킬과 진화 갈래를 가진 56명의 영웅. 조합과 배치가 승부를 가릅니다.</p></div>
+      <div class="roster">
+        <div class="hcard reveal" style="--c:#ff6b4a"><img src="img/h_kaiser.png" alt="카이저"><span class="tier">신화</span><h4>카이저</h4><p>전장을 지배하는 용기사</p></div>
+        <div class="hcard reveal d1" style="--c:#b48cff"><img src="img/h_astra.png" alt="아스트라"><span class="tier">신화</span><h4>아스트라</h4><p>별을 부르는 여제</p></div>
+        <div class="hcard reveal d2" style="--c:#ffb347"><img src="img/h_phoenix.png" alt="플레아"><span class="tier">신화</span><h4>플레아</h4><p>되살아나는 불사조</p></div>
+        <div class="hcard reveal d3" style="--c:#7fc8ff"><img src="img/h_thunder_lord.png" alt="라이젠"><span class="tier">신화</span><h4>라이젠</h4><p>번개를 다루는 뇌신</p></div>
+        <div class="hcard reveal" style="--c:#9fe6ff"><img src="img/h_glacier_queen.png" alt="설아"><span class="tier">신화</span><h4>설아</h4><p>모든 것을 얼리는 빙하 여왕</p></div>
+        <div class="hcard reveal d1" style="--c:#e9e1d4"><img src="img/h_blade_master.png" alt="무영"><span class="tier">신화</span><h4>무영</h4><p>그림자보다 빠른 검성</p></div>
+        <div class="hcard reveal d2" style="--c:#ffe08a"><img src="img/h_celestial_archer.png" alt="스텔라"><span class="tier">신화</span><h4>스텔라</h4><p>하늘을 꿰뚫는 천상의 궁수</p></div>
+        <div class="hcard reveal d3" style="--c:#9fe0b0"><img src="img/h_grand_oracle.png" alt="세레스"><span class="tier">신화</span><h4>세레스</h4><p>아군을 이끄는 대예언자</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kings">
+    <div class="wrap">
+      <div class="reveal"><div class="eyebrow">KINGS</div>
+      <h2>성을 지키는 <em>6명의 왕</em></h2>
+      <p class="lead">왕마다 공격 방식과 능력이 다릅니다. 어떤 왕으로 출정할지가 첫 번째 전략.</p></div>
+      <div class="kings reveal d1">
+        <div class="king" style="background-image:url(img/king_edric.jpg)"><div class="k"><small>DAWN</small><b>에드릭</b><span>새벽의 왕 · 성에서 화살로 적을 저격</span></div></div>
+        <div class="king" style="background-image:url(img/king_gordin.jpg)"><div class="k"><small>IRON</small><b>고르딘</b><span>철벽의 왕 · 왕 체력과 유닛 방어 강화</span></div></div>
+        <div class="king" style="background-image:url(img/king_midar.jpg)"><div class="k"><small>GOLD</small><b>미다르</b><span>황금의 왕 · 웨이브 골드와 시작 골드 증가</span></div></div>
+        <div class="king" style="background-image:url(img/king_igretta.jpg)"><div class="k"><small>FLAME</small><b>이그레타</b><span>화염의 여왕 · 범위 공격과 유닛 공격력</span></div></div>
+        <div class="king" style="background-image:url(img/king_volteon.jpg)"><div class="k"><small>STORM</small><b>볼테온</b><span>폭풍의 왕 · 연쇄 번개와 공격 속도</span></div></div>
+        <div class="king" style="background-image:url(img/king_nocturs.jpg)"><div class="k"><small>WRAITH</small><b>녹투르스</b><span>망령의 왕 · 약한 적 처형과 보스 피해</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="modes">
+    <div class="wrap">
+      <div class="reveal"><div class="eyebrow">GAME MODES</div>
+      <h2>매일 다른 <em>전장</em></h2>
+      <p class="lead">스테이지 정복부터 실시간 대결, 끝없는 탑까지. 하루에도 여러 방식으로 즐기세요.</p></div>
+      <div class="modes">
+        <div class="mode reveal" style="background-image:url(img/bg_summon_hall.jpg)"><div class="m"><em>SUMMON</em><b>영웅 소환</b><span>신화를 노리는 소환의 전당</span></div></div>
+        <div class="mode reveal d1" style="background-image:url(img/bg_mode_pvp.jpg)"><div class="m"><em>REAL-TIME</em><b>1:1 대결 · 협동</b><span>실시간으로 맞붙고, 함께 막아내고</span></div></div>
+        <div class="mode reveal d2" style="background-image:url(img/bg_mode_tower.jpg)"><div class="m"><em>ENDLESS</em><b>무한의 탑</b><span>한 층씩 오르는 한계 도전</span></div></div>
+        <div class="mode reveal d3" style="background-image:url(img/bg_mode_dungeon.jpg)"><div class="m"><em>DAILY</em><b>요일 던전</b><span>요일마다 다른 보상과 규칙</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <div class="wrap center">
+      <div class="reveal"><div class="eyebrow">SCREENSHOTS</div>
+      <h2>게임 <em>미리보기</em></h2></div>
+      <div class="gallery reveal d1">
+        <div class="phone"><img src="img/lk_shot1.jpg" alt="게임 화면 1" loading="lazy"></div>
+        <div class="phone"><img src="img/lk_shot2.jpg" alt="게임 화면 2" loading="lazy"></div>
+        <div class="phone"><img src="img/lk_shot3.jpg" alt="게임 화면 3" loading="lazy"></div>
+        <div class="phone"><img src="img/lk_shot4.jpg" alt="게임 화면 4" loading="lazy"></div>
+        <div class="phone"><img src="img/lk_shot5.jpg" alt="게임 화면 5" loading="lazy"></div>
+        <div class="phone"><img src="img/lk_shot6.jpg" alt="게임 화면 6" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="reveal"><div class="eyebrow">NEWS</div>
+      <h2>새 <em>소식</em></h2></div>
+      <div class="news">
+        <article class="post reveal">
+          <div class="img" style="background-image:url(img/bg_relic_vault.jpg)"></div>
+          <div class="body"><time>2026.12</time><h4>0.22.5 업데이트 · 영구 강화 Lv.100과 금화 상점</h4><p>영구 강화 돌파, 금화 상점, 장비 계열(지팡이·성서), 실시간 랭킹을 더했습니다.</p></div>
+        </article>
+        <article class="post reveal d1">
+          <div class="img" style="background-image:url(img/bg_ban_legend.jpg)"></div>
+          <div class="body"><time>2026.12</time><h4>그랜드 오픈 축제 준비 중</h4><p>정식 출시와 함께 7일 동안 접속만 해도 레전드 소환권과 루비를 드립니다.</p></div>
+        </article>
+        <article class="post reveal d2">
+          <div class="img" style="background-image:url(img/bg_lobby_army.jpg)"></div>
+          <div class="body"><time>2026.11</time><h4>Google Play 비공개 테스트 시작</h4><p>테스터 여러분의 의견으로 매일 고쳐 나가고 있습니다. 감사합니다.</p></div>
+        </article>
       </div>
     </div>
   </section>
 
   <section id="studio">
-    <div class="wrap">
-      <div class="eyebrow">THE STUDIO</div>
-      <h2>뜨거운 쇠를 두드리듯,<br>한 번 더 고쳐 만듭니다</h2>
-      <p class="lead">DARKFORGE GAMES는 기획부터 아트, 개발, 운영까지 직접 만드는 작은 모바일 게임 스튜디오입니다. 플레이어의 한 마디가 다음 업데이트가 됩니다.</p>
-      <div class="values">
-        <div class="value"><div class="ic">⚖</div><h4>공정한 과금</h4><p>확률은 모두 공개하고, 무과금 플레이어도 끝까지 즐길 수 있게 설계합니다.</p></div>
-        <div class="value"><div class="ic">⚒</div><h4>꾸준한 업데이트</h4><p>새 영웅·이벤트·콘텐츠를 계속 더하며 오래 즐길 수 있는 게임을 만듭니다.</p></div>
-        <div class="value"><div class="ic">✉</div><h4>빠른 소통</h4><p>리뷰와 문의는 직접 읽고 답합니다. 버그는 확인 즉시 고칩니다.</p></div>
+    <div class="wrap studio">
+      <div class="forge-art reveal"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#forge"/></svg></div>
+      <div class="reveal d1">
+        <div class="eyebrow">THE STUDIO</div>
+        <h2>뜨거운 쇠를 두드리듯,<br><em>한 번 더</em> 고쳐 만듭니다</h2>
+        <p class="lead">DARKFORGE GAMES는 기획부터 아트, 개발, 운영까지 직접 만드는 모바일 게임 스튜디오입니다. 플레이어의 한 마디가 다음 업데이트가 됩니다.</p>
+        <div class="values">
+          <div class="value"><div class="ic">⚖</div><div><h4>공정한 과금</h4><p>확률은 모두 공개하고, 무과금으로도 끝까지 즐길 수 있게 설계합니다.</p></div></div>
+          <div class="value"><div class="ic">⚒</div><div><h4>꾸준한 업데이트</h4><p>새 영웅·이벤트·콘텐츠를 계속 더하며 오래 즐길 게임을 만듭니다.</p></div></div>
+          <div class="value"><div class="ic">✉</div><div><h4>빠른 소통</h4><p>리뷰와 문의는 직접 읽고 답합니다. 버그는 확인 즉시 고칩니다.</p></div></div>
+        </div>
       </div>
     </div>
   </section>
 
   <section id="contact">
     <div class="wrap">
-      <div class="eyebrow">CONTACT</div>
-      <h2>문의</h2>
-      <p class="lead">게임 이용 문의, 버그 제보, 제휴·협업 제안 모두 환영합니다.</p>
-      <div class="contact-box">
-        <div class="contact-row"><span>게임 안에서</span><b>설정 → 문의·버그 신고</b></div>
-        <div class="contact-row"><span>개인정보처리방침</span><b><a href="https://darkforge-games.com/legionkingdom-privacy/" target="_blank" rel="noopener">레기온 킹덤 개인정보처리방침 ›</a></b></div>
+      <div class="reveal"><div class="eyebrow">CONTACT</div>
+      <h2>함께 <em>이야기해요</em></h2>
+      <p class="lead">게임 이용 문의, 버그 제보, 제휴·협업 제안 모두 환영합니다.</p></div>
+      <div class="contact">
+        <div class="cbox reveal"><small>IN GAME</small><b>설정 → 문의·버그 신고</b><span>게임 안에서 바로 보내면 가장 빠르게 확인합니다.</span></div>
+        <a class="cbox reveal d1" href="https://kimseulgid.github.io/legionkingdom-privacy/" target="_blank" rel="noopener"><small>POLICY</small><b>개인정보처리방침 ›</b><span>레기온 킹덤 디펜스 개인정보 처리 안내</span></a>
       </div>
     </div>
   </section>
@@ -211,25 +411,36 @@ footer a:hover{color:var(--ember2)}
 
 <footer>
   <div class="wrap">
-    <div>© 2026 DARKFORGE GAMES. All rights reserved.</div>
-    <div><a href="https://darkforge-games.com/legionkingdom-privacy/" target="_blank" rel="noopener">개인정보처리방침</a></div>
+    <div>
+      <div class="fbrand"><svg viewBox="0 0 64 64"><use href="#forge"/></svg>DARKFORGE GAMES</div>
+      <div>© 2026 DARKFORGE GAMES. All rights reserved.</div>
+    </div>
+    <div class="flinks">
+      <a href="#game">게임</a>
+      <a href="https://kimseulgid.github.io/legionkingdom-privacy/" target="_blank" rel="noopener">개인정보처리방침</a>
+      <a href="#contact">문의</a>
+    </div>
   </div>
 </footer>
 
+<a class="to-top" id="toTop" href="#top" aria-label="맨 위로">↑</a>
+
 <script>
-// 첫 화면 불티: 아래에서 위로 떠오르는 작은 불씨
 (function(){
-  var hero=document.querySelector('.hero');
-  var n=window.innerWidth<600?18:34;
-  for(var i=0;i<n;i++){
-    var e=document.createElement('span');
-    e.className='ember';
-    e.style.left=(Math.random()*100)+'%';
-    e.style.animationDuration=(6+Math.random()*8)+'s';
-    e.style.animationDelay=(-Math.random()*12)+'s';
-    var s=2+Math.random()*4;e.style.width=s+'px';e.style.height=s+'px';
-    hero.appendChild(e);
-  }
+  var hdr=document.getElementById('hdr'),top=document.getElementById('toTop');
+  function onScroll(){var y=window.scrollY;hdr.classList.toggle('solid',y>40);top.classList.toggle('show',y>700)}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var nav=document.getElementById('nav');
+  document.getElementById('burger').addEventListener('click',function(){nav.classList.toggle('open')});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+  var hero=document.querySelector('.hero');var n=window.innerWidth<700?16:34;
+  for(var i=0;i<n;i++){var e=document.createElement('span');e.className='ember';var s=2+Math.random()*4;
+    e.style.cssText='left:'+(Math.random()*100)+'%;width:'+s+'px;height:'+s+'px;animation-duration:'+(7+Math.random()*9)+'s;animation-delay:'+(-Math.random()*14)+'s;--dx:'+((Math.random()-.5)*120)+'px';
+    hero.appendChild(e)}
 })();
 </script>
 </body>
