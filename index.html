@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DARKFORGE GAMES | 레기온 킹덤 디펜스</title>
+<meta name="description" content="DARKFORGE GAMES(다크포지 게임즈) 공식 홈페이지. 모바일 랜덤 디펜스 게임 레기온 킹덤 디펜스(Legion Kingdom) 개발사.">
+<meta name="keywords" content="DARKFORGE GAMES, 다크포지 게임즈, 레기온 킹덤, 레기온 킹덤 디펜스, 레기온킹덤, Legion Kingdom, 랜덤 디펜스, 모바일 게임">
+<link rel="canonical" href="https://kimseulgid.github.io/">
+<!-- 네이버 서치어드바이저 사이트 소유 확인: 받은 코드로 아래 content 를 바꿈 -->
+<meta name="naver-site-verification" content="">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kimseulgid.github.io/">
+<meta property="og:title" content="DARKFORGE GAMES">
+<meta property="og:description" content="작은 대장간에서, 오래 즐길 세계를 벼립니다. 레기온 킹덤: 랜덤 디펜스">
+<meta property="og:image" content="https://kimseulgid.github.io/img/lk_feature.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0a0c; --bg2:#141116; --card:#1a161c; --line:rgba(255,255,255,.08);
+  --text:#efe9e4; --dim:#a79f98; --ember:#ff7a2f; --ember2:#ffb347; --steel:#8fa6c4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Noto Sans KR",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* 상단 메뉴 */
+header{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(11,10,12,.72);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Cinzel,serif;font-weight:800;letter-spacing:.12em;font-size:18px}
+.brand svg{width:30px;height:30px}
+nav a{margin-left:22px;color:var(--dim);font-size:15px;font-weight:500;transition:color .2s}
+nav a:hover{color:var(--ember2)}
+@media (max-width:600px){nav a{margin-left:14px;font-size:14px}.brand span{display:none}}
+
+/* 첫 화면 */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;
+  background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(255,110,40,.28),transparent 70%),
+             radial-gradient(ellipse 60% 50% at 50% 0%,rgba(90,110,160,.16),transparent 70%),var(--bg)}
+.hero .mark{width:120px;height:120px;margin:0 auto 26px;filter:drop-shadow(0 0 24px rgba(255,122,47,.55))}
+.hero h1{font-family:Cinzel,serif;font-weight:800;font-size:clamp(40px,8vw,86px);letter-spacing:.14em;line-height:1.05;
+  background:linear-gradient(180deg,#fff4e6 0%,#ffc27a 55%,#ff7a2f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-family:Cinzel,serif;letter-spacing:.5em;color:var(--steel);font-size:clamp(12px,2vw,16px);margin-top:6px}
+.hero p.tag{margin:28px auto 0;max-width:560px;color:var(--dim);font-size:clamp(16px,2.2vw,19px)}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:36px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:16px;
+  background:linear-gradient(180deg,var(--ember2),var(--ember));color:#1b0d03;box-shadow:0 8px 30px rgba(255,122,47,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(255,122,47,.5)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.25);box-shadow:none}
+.ember{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--ember2);box-shadow:0 0 10px 2px var(--ember);opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0) scale(1);opacity:0}10%{opacity:.9}100%{transform:translateY(-95vh) scale(.3);opacity:0}}
+.hero h1{word-break:keep-all}
+@media (max-width:600px){.hero h1{font-size:11vw;letter-spacing:.06em}.hero .sub{letter-spacing:.35em}.hero p.tag{padding:0 16px}}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--dim);font-size:13px;letter-spacing:.2em}
+
+/* 섹션 공통 */
+section{padding:110px 0}
+.eyebrow{font-family:Cinzel,serif;color:var(--ember);letter-spacing:.35em;font-size:13px;font-weight:600}
+h2{font-size:clamp(28px,4.4vw,42px);font-weight:900;margin:10px 0 18px;line-height:1.25}
+.lead{color:var(--dim);max-width:640px;font-size:17px}
+
+/* 게임 */
+#games{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
+.game{margin-top:46px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.game .art{position:relative;height:100%;min-height:340px;background:url(img/lk_feature.jpg) left center/cover}
+.game .art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,var(--card))}
+.game .info{padding:40px 40px 40px 0}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(255,122,47,.14);color:var(--ember2);border:1px solid rgba(255,122,47,.35)}
+.game h3{font-size:30px;font-weight:900;margin:14px 0 6px}
+.game .genre{color:var(--steel);font-size:15px;margin-bottom:18px}
+.game ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+.game li{display:flex;gap:10px;color:#d8d0c9;font-size:15.5px}
+.game li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;transform:rotate(45deg);background:var(--ember)}
+.store{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:14px;background:#000;border:1px solid rgba(255,255,255,.22);transition:border-color .2s}
+.store:hover{border-color:var(--ember2)}
+.store small{display:block;font-size:11px;color:var(--dim);line-height:1}
+.store b{font-size:17px;line-height:1.2}
+@media (max-width:860px){.game{grid-template-columns:1fr}.game .art{min-height:220px}.game .art::after{background:linear-gradient(180deg,transparent 55%,var(--card))}.game .info{padding:0 24px 32px}}
+
+.shots{display:flex;gap:16px;overflow-x:auto;padding:34px 2px 10px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.shots img{flex:none;width:200px;border-radius:18px;border:1px solid var(--line);scroll-snap-align:start;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+
+/* 스튜디오 */
+.values{margin-top:46px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.value{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 26px}
+.value .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(255,122,47,.12);color:var(--ember2);font-size:22px;margin-bottom:16px}
+.value h4{font-size:19px;margin-bottom:8px}
+.value p{color:var(--dim);font-size:15px}
+@media (max-width:860px){.values{grid-template-columns:1fr}}
+
+/* 문의 */
+#contact{text-align:center;background:radial-gradient(ellipse 70% 80% at 50% 120%,rgba(255,110,40,.18),transparent 70%),var(--bg)}
+#contact .lead{margin:0 auto}
+.contact-box{margin:34px auto 0;max-width:560px;display:grid;gap:14px}
+.contact-row{display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;text-align:left}
+.contact-row span{color:var(--dim);font-size:14px}
+.contact-row b{font-size:15.5px}
+
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a:hover{color:var(--ember2)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#forge"/></svg>
+      <span>DARKFORGE</span>
+    </a>
+    <nav>
+      <a href="#games">게임</a>
+      <a href="#studio">스튜디오</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </div>
+</header>
+
+<!-- 로고: 모루 + 불꽃 -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#ffa53a"/><stop offset="1" stop-color="#ffe7a8"/>
+    </linearGradient>
+    <symbol id="forge" viewBox="0 0 64 64">
+      <path fill="url(#fl)" d="M32 4c4 8 12 12 10 22-1 6-5 9-10 10 4-5 3-10-1-14 0 6-6 8-8 14-1 3 0 6 2 8-7-2-11-8-10-15 1-9 13-14 17-25z"/>
+      <path fill="#c9d3e0" d="M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z"/>
+      <path fill="#8fa6c4" d="M22 54h20v4H22z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#forge"/></svg>
+      <h1>DARKFORGE</h1>
+      <div class="sub">G A M E S</div>
+      <p class="tag">작은 대장간에서, 오래 즐길 세계를 벼립니다.<br>정직한 재미와 꾸준한 업데이트로 만드는 모바일 게임 스튜디오.</p>
+      <a class="btn" href="#games">첫 작품 보러 가기 →</a>
+    </div>
+    <div class="scroll-hint">SCROLL</div>
+  </section>
+
+  <section id="games">
+    <div class="wrap">
+      <div class="eyebrow">OUR GAMES</div>
+      <h2>레기온 킹덤: 랜덤 디펜스</h2>
+      <p class="lead">몰려오는 적에게서 왕을 지켜라. 뽑을 때마다 달라지는 영웅, 합성과 진화로 완성하는 나만의 군단.</p>
+
+      <div class="game">
+        <div class="art" role="img" aria-label="레기온 킹덤 대표 이미지"></div>
+        <div class="info">
+          <span class="badge">Google Play 비공개 테스트 중 · 곧 출시</span>
+          <h3>Legion Kingdom</h3>
+          <div class="genre">레기온 킹덤 디펜스 · 랜덤 디펜스 · 수집형 RPG · Android</div>
+          <ul>
+            <li>노멀부터 신화까지 영웅 56종 · 합성과 3단계 진화, 신화는 갈림길 진화</li>
+            <li>실시간 1:1 대결과 친구와 함께하는 2인 협동 방어</li>
+            <li>무한의 탑 · 요일 던전 · 유물 · 왕 수집으로 이어지는 성장</li>
+            <li>무과금으로도 신화까지 — 공정하게 설계한 성장 곡선</li>
+          </ul>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener">
+            <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path fill="#34d399" d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z"/><path fill="#60a5fa" d="M18.5 9.5L14 14 1 1c.3-.2.8-.2 1.3 0l16.2 8.5z"/><path fill="#f87171" d="M18.5 18.5L2.3 27c-.5.2-1 .2-1.3 0l13-13 4.5 4.5z"/><path fill="#fbbf24" d="M24.6 12.4c1 .6 1 2.6 0 3.2l-6.1 2.9L14 14l4.5-4.5 6.1 2.9z"/></svg>
+            <div><small>GET IT ON</small><b>Google Play</b></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="shots" aria-label="게임 화면">
+        <img src="img/lk_shot1.jpg" alt="게임 화면 1" loading="lazy">
+        <img src="img/lk_shot2.jpg" alt="게임 화면 2" loading="lazy">
+        <img src="img/lk_shot3.jpg" alt="게임 화면 3" loading="lazy">
+        <img src="img/lk_shot4.jpg" alt="게임 화면 4" loading="lazy">
+        <img src="img/lk_shot5.jpg" alt="게임 화면 5" loading="lazy">
+        <img src="img/lk_shot6.jpg" alt="게임 화면 6" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="studio">
+    <div class="wrap">
+      <div class="eyebrow">THE STUDIO</div>
+      <h2>뜨거운 쇠를 두드리듯,<br>한 번 더 고쳐 만듭니다</h2>
+      <p class="lead">DARKFORGE GAMES는 기획부터 아트, 개발, 운영까지 직접 만드는 작은 모바일 게임 스튜디오입니다. 플레이어의 한 마디가 다음 업데이트가 됩니다.</p>
+      <div class="values">
+        <div class="value"><div class="ic">⚖</div><h4>공정한 과금</h4><p>확률은 모두 공개하고, 무과금 플레이어도 끝까지 즐길 수 있게 설계합니다.</p></div>
+        <div class="value"><div class="ic">⚒</div><h4>꾸준한 업데이트</h4><p>새 영웅·이벤트·콘텐츠를 계속 더하며 오래 즐길 수 있는 게임을 만듭니다.</p></div>
+        <div class="value"><div class="ic">✉</div><h4>빠른 소통</h4><p>리뷰와 문의는 직접 읽고 답합니다. 버그는 확인 즉시 고칩니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="eyebrow">CONTACT</div>
+      <h2>문의</h2>
+      <p class="lead">게임 이용 문의, 버그 제보, 제휴·협업 제안 모두 환영합니다.</p>
+      <div class="contact-box">
+        <div class="contact-row"><span>게임 안에서</span><b>설정 → 문의·버그 신고</b></div>
+        <div class="contact-row"><span>개인정보처리방침</span><b><a href="https://kimseulgid.github.io/legionkingdom-privacy/" target="_blank" rel="noopener">레기온 킹덤 개인정보처리방침 ›</a></b></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 DARKFORGE GAMES. All rights reserved.</div>
+    <div><a href="https://kimseulgid.github.io/legionkingdom-privacy/" target="_blank" rel="noopener">개인정보처리방침</a></div>
+  </div>
+</footer>
+
+<script>
+// 첫 화면 불티: 아래에서 위로 떠오르는 작은 불씨
+(function(){
+  var hero=document.querySelector('.hero');
+  var n=window.innerWidth<600?18:34;
+  for(var i=0;i<n;i++){
+    var e=document.createElement('span');
+    e.className='ember';
+    e.style.left=(Math.random()*100)+'%';
+    e.style.animationDuration=(6+Math.random()*8)+'s';
+    e.style.animationDelay=(-Math.random()*12)+'s';
+    var s=2+Math.random()*4;e.style.width=s+'px';e.style.height=s+'px';
+    hero.appendChild(e);
+  }
+})();
+</script>
+</body>
+</html>
