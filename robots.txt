@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kimseulgid.github.io/sitemap.xml
+Sitemap: https://darkforge-games.com/sitemap.xml
