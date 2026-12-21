@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darkforge-games.com/sitemap.xml
