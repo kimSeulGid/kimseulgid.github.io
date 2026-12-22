@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>레기온 킹덤 디펜스 (레기온킹덤디펜스) 게임 가이드 | DARKFORGE GAMES</title>
+<title>레기온 킹덤 디펜스 게임 가이드 | DARKFORGE GAMES</title>
 <meta name="description" content="레기온킹덤디펜스 · 레기온 킹덤 디펜스 공략·가이드: 영웅 등급, 진화, 배치, 상성, 6명의 왕, 성장 방법, 게임 모드와 자주 묻는 질문.">
 <link rel="canonical" href="https://darkforge-games.com/legion-kingdom/">
 <meta property="og:type" content="article">
@@ -14,21 +14,28 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#09080a">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="icon" type="image/png" href="/img/icon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/forge.svg">
 <link rel="stylesheet" href="/assets/sub.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<script src="/assets/menu.js" defer></script>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#ffa53a"/><stop offset="1" stop-color="#ffe7a8"/></linearGradient>
-<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7edf5"/><stop offset="1" stop-color="#8fa6c4"/></linearGradient>
-<symbol id="forge" viewBox="0 0 64 64"><path fill="url(#fl)" d="M32 4c4 8 12 12 10 22-1 6-5 9-10 10 4-5 3-10-1-14 0 6-6 8-8 14-1 3 0 6 2 8-7-2-11-8-10-15 1-9 13-14 17-25z"/><path fill="url(#st)" d="M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z"/></symbol></defs></svg>
-<header><div class="wrap">
-<a class="brand" href="/"><svg viewBox="0 0 64 64"><use href="#forge"/></svg><span>DARKFORGE</span></a>
-<nav class="menu"><a href="/legion-kingdom/" class="on">게임 가이드</a><a href="/news/">소식</a><a href="/press/">보도자료</a><a href="/#contact">문의</a></nav>
-</div></header>
+<body class="inner">
+<header class="mast">
+  <div class="wrap">
+    <a class="wordmark" href="/" aria-label="DARKFORGE GAMES 홈"><img src="/assets/forge.svg" width="40" height="44" alt=""><span>DARKFORGE <span>GAMES</span></span></a>
+    <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    <nav id="nav" aria-label="주 메뉴">
+      <a href="/#game">게임 소개</a>
+      <a href="/#heroes">영웅과 왕</a>
+      <a href="/legion-kingdom/" aria-current="page">가이드</a>
+      <a href="/news/">소식</a>
+      <a href="/press/">보도자료</a>
+      <a href="/#studio">스튜디오</a>
+      <a href="/#contact">문의</a>
+    </nav>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener" aria-label="Google Play에서 보기 (새 창)">Google Play <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+</header>
 <div class="page-hero"><div class="bg" style="background-image:url(/img/bg_lobby_army.jpg)"></div><div class="wrap">
 <div class="eyebrow">GAME GUIDE</div><h1>레기온 킹덤 디펜스 <em>가이드</em></h1><p class="lead">처음 시작하는 지휘관을 위한 기본 공략. 영웅, 배치, 상성, 왕, 성장까지 한 번에 정리했습니다.</p>
 </div></div>
@@ -42,7 +49,7 @@
 <section><h2>영웅 <em>등급</em>과 진화</h2>
 <p><span class="tier" style="background:#b8c0cc">노멀</span> <span class="tier" style="background:#6fb3ff">레어</span> <span class="tier" style="background:#b48cff">에픽</span> <span class="tier" style="background:#ffb347">레전드</span> <span class="tier" style="background:#ff6b6b">신화</span> </p>
 <ul class="dots">
-<li>영웅은 노멀부터 신화까지 5개 등급, 모두 56명입니다. 등급이 높을수록 강하지만 식량을 더 많이 씁니다.</li>
+<li>영웅은 노멀부터 신화까지 5개 등급으로 나뉘며, 한정 영웅을 포함해 총 57명입니다. 등급이 높을수록 강하지만 식량을 더 많이 씁니다.</li>
 <li>전투 중 골드로 유닛을 <b>진화</b>시키면 능력치가 크게 오르고 모습이 바뀝니다 (최대 3단계).</li>
 <li>신화 영웅은 마지막 진화에서 <b>두 갈래 중 하나</b>를 고릅니다 (예: 카이저 → 천룡제 / 용살자).</li>
 <li>얻은 영웅만 전투 상점 카드에 나오므로, 로비의 <b>영웅 소환</b>으로 영웅을 모으는 것이 성장의 시작입니다.</li>
@@ -80,10 +87,10 @@
 <li><b>유물 · 왕</b>: 유물은 군단 전체를, 왕은 성의 공격과 능력을 강화합니다.</li>
 </ul></section>
 
-<section><h2>게임 <em>모드</em></h2>
+<section id="modes"><h2>게임 <em>모드</em></h2>
 <div class="grid">
 <div class="card"><b>스테이지</b><span>스테이지를 깨며 다음 지역을 엽니다. 남은 왕 체력에 따라 별 1~3개.</span></div>
-<div class="card"><b>1:1 대결 · 협동</b><span>실시간으로 다른 사람과 대결하거나 친구와 함께 막습니다.</span></div>
+<div class="card"><b>1:1 왕국 점령전 · 협동전</b><span>상대 왕국에 몬스터를 파견하거나, 동료와 각자의 왕을 지킵니다.</span></div>
 <div class="card"><b>무한의 탑</b><span>한 층씩 올라가며 보상을 받는 도전 모드.</span></div>
 <div class="card"><b>요일 던전</b><span>요일마다 다른 재료를 주는 던전.</span></div>
 </div></section>

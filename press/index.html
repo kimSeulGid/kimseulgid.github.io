@@ -14,21 +14,28 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#09080a">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="icon" type="image/png" href="/img/icon-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="icon" href="/assets/forge.svg">
 <link rel="stylesheet" href="/assets/sub.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<script src="/assets/menu.js" defer></script>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".6" stop-color="#ffa53a"/><stop offset="1" stop-color="#ffe7a8"/></linearGradient>
-<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7edf5"/><stop offset="1" stop-color="#8fa6c4"/></linearGradient>
-<symbol id="forge" viewBox="0 0 64 64"><path fill="url(#fl)" d="M32 4c4 8 12 12 10 22-1 6-5 9-10 10 4-5 3-10-1-14 0 6-6 8-8 14-1 3 0 6 2 8-7-2-11-8-10-15 1-9 13-14 17-25z"/><path fill="url(#st)" d="M8 40h40c0 4 4 6 8 6v4H40l-2 4h4v4H22v-4h4l-2-4c-9 0-14-4-16-10z"/></symbol></defs></svg>
-<header><div class="wrap">
-<a class="brand" href="/"><svg viewBox="0 0 64 64"><use href="#forge"/></svg><span>DARKFORGE</span></a>
-<nav class="menu"><a href="/legion-kingdom/">게임 가이드</a><a href="/news/">소식</a><a href="/press/" class="on">보도자료</a><a href="/#contact">문의</a></nav>
-</div></header>
+<body class="inner">
+<header class="mast">
+  <div class="wrap">
+    <a class="wordmark" href="/" aria-label="DARKFORGE GAMES 홈"><img src="/assets/forge.svg" width="40" height="44" alt=""><span>DARKFORGE <span>GAMES</span></span></a>
+    <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><span></span></button>
+    <nav id="nav" aria-label="주 메뉴">
+      <a href="/#game">게임 소개</a>
+      <a href="/#heroes">영웅과 왕</a>
+      <a href="/legion-kingdom/">가이드</a>
+      <a href="/news/">소식</a>
+      <a href="/press/" aria-current="page">보도자료</a>
+      <a href="/#studio">스튜디오</a>
+      <a href="/#contact">문의</a>
+    </nav>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.lkd.legionkingdom" target="_blank" rel="noopener" aria-label="Google Play에서 보기 (새 창)">Google Play <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+  </div>
+</header>
 <div class="page-hero"><div class="bg" style="background-image:url(/img/bg_splash.jpg)"></div><div class="wrap">
 <div class="eyebrow">PRESS KIT</div><h1>보도자료 · <em>프레스 킷</em></h1><p class="lead">기자·크리에이터를 위한 게임 정보와 이미지입니다.</p>
 </div></div>
@@ -40,23 +47,32 @@
 <tr><th>개발</th><td>DARKFORGE GAMES</td></tr>
 <tr><th>장르</th><td>랜덤 디펜스 · 수집형 RPG</td></tr>
 <tr><th>플랫폼</th><td>Android (Google Play) · iOS 준비 예정</td></tr>
-<tr><th>상태</th><td>Google Play 비공개 테스트 중, 정식 출시 준비</td></tr>
+<tr><th>상태</th><td>Google Play 정식 서비스 중 (2026년 12월 출시)</td></tr>
 <tr><th>언어</th><td>한국어 · English · 繁體中文</td></tr>
 <tr><th>요금</th><td>무료 (게임 내 구매 있음)</td></tr>
 </table></section>
 <section><h2><em>소개</em> 문구</h2>
-<p>몰려오는 적에게서 왕을 지켜라! 레기온 킹덤은 무작위로 나오는 영웅을 배치하고 합성·진화시켜 나만의 군단을 만드는 랜덤 디펜스 게임입니다. 노멀부터 신화까지 56명의 영웅, 6명의 왕, 실시간 1:1 대결과 2인 협동, 무한의 탑과 요일 던전을 즐길 수 있습니다.</p></section>
+<p>몰려오는 적에게서 왕을 지켜라! 레기온 킹덤은 무작위로 나오는 영웅을 배치하고 합성·진화시켜 나만의 군단을 만드는 랜덤 디펜스 게임입니다. 영웅 57명(한정 영웅 포함)과 왕 6명을 만나고, 실시간 1:1 왕국 점령전과 2인 협동전, 무한의 탑과 요일 던전을 즐길 수 있습니다.</p></section>
 <section><h2>이미지 <em>내려받기</em></h2>
-<p>기사·영상·소개 글에 자유롭게 사용하실 수 있습니다. 이미지를 눌러 원본을 받으세요.</p>
+<p>기사·영상·소개 글에 자유롭게 사용하실 수 있습니다. 이미지를 누르면 파일을 내려받을 수 있습니다.</p>
 <div class="dl">
 <a href="/img/og.jpg" download><img src="/img/og.jpg" alt="대표 이미지"><span>대표 이미지 1200×630</span></a>
-<a href="/img/lk_feature.jpg" download><img src="/img/lk_feature.jpg" alt="그래픽 이미지"><span>스토어 그래픽</span></a>
-<a href="/img/lk_emblem.png" download><img src="/img/lk_emblem.png" alt="게임 로고"><span>게임 로고 (투명)</span></a>
+<a href="/img/legion/feature.png" download><img src="/img/legion/feature.png" alt="그래픽 이미지"><span>스토어 그래픽</span></a>
+<a href="/img/legion/title_logo_ko.webp" download><img src="/img/legion/title_logo_ko.webp" alt="레기온 킹덤"><span>게임 로고 (투명)</span></a>
+<a href="/img/lk_emblem.png" download><img src="/img/lk_emblem.png" alt="게임 문장"><span>왕국 문장 (투명)</span></a>
 <a href="/img/icon-512.png" download><img src="/img/icon-512.png" alt="아이콘"><span>아이콘 512×512</span></a>
-<a href="/img/lk_shot1.jpg" download><img src="/img/lk_shot1.jpg" alt="스크린샷 1"><span>스크린샷 1</span></a>
-<a href="/img/lk_shot2.jpg" download><img src="/img/lk_shot2.jpg" alt="스크린샷 2"><span>스크린샷 2</span></a>
-<a href="/img/lk_shot3.jpg" download><img src="/img/lk_shot3.jpg" alt="스크린샷 3"><span>스크린샷 3</span></a>
-<a href="/img/lk_shot5.jpg" download><img src="/img/lk_shot5.jpg" alt="스크린샷 5"><span>스크린샷 5</span></a>
+</div>
+<h3>게임 화면</h3>
+<p>테스트 버전의 플레이 예시입니다. 소환 결과와 편성은 플레이에 따라 달라집니다.</p>
+<div class="dl screens">
+<a href="/img/legion/screen-1.webp" download><img loading="lazy" src="/img/legion/screen-1.webp" alt="20웨이브 보스에게 태양 낙하를 쓰는 카이저"><span>카이저의 태양 낙하</span></a>
+<a href="/img/legion/screen-2.webp" download><img loading="lazy" src="/img/legion/screen-2.webp" alt="AI 상대의 왕국으로 암살자 파견"><span>1:1 왕국 점령전</span></a>
+<a href="/img/legion/screen-3.webp" download><img loading="lazy" src="/img/legion/screen-3.webp" alt="카이저의 능력치와 각성 재료"><span>신화 영웅 각성</span></a>
+<a href="/img/legion/screen-4.webp" download><img loading="lazy" src="/img/legion/screen-4.webp" alt="서리 거인과 맞선 30웨이브"><span>서리 협곡 결전</span></a>
+<a href="/img/legion/screen-5.webp" download><img loading="lazy" src="/img/legion/screen-5.webp" alt="영웅 10회 소환 결과 예시"><span>영웅 10회 소환</span></a>
+<a href="/img/legion/screen-6.webp" download><img loading="lazy" src="/img/legion/screen-6.webp" alt="두 왕의 체력과 AI 동료 보기"><span>두 왕의 협동전</span></a>
+<a href="/img/legion/screen-7.webp" download><img loading="lazy" src="/img/legion/screen-7.webp" alt="플레아의 범위 공격 미리보기"><span>불사조 강림</span></a>
+<a href="/img/legion/screen-8.webp" download><img loading="lazy" src="/img/legion/screen-8.webp" alt="여섯 왕 중 에드릭의 능력과 레벨"><span>출전할 왕 선택</span></a>
 </div></section>
 <section><h2><em>연락</em></h2><p>취재·협업 문의는 <a href="/#contact" style="color:var(--ember2)">홈페이지 문의</a>로 보내 주세요.</p></section>
 
